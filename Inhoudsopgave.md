@@ -1,4 +1,3 @@
-# Inhoudsopgave
 * [👁 Analyse]()
 * [📝 Ontwerpen]()
 * [🛠 Bouwen]()
