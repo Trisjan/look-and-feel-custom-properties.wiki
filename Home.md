@@ -1,6 +1,6 @@
 # Inhoudsopgave
-[👁 Analyse]()
-[📝 Ontwerpen]()
-[🛠 Bouwen]()
-[📲 Integreren]()
-[💻 Testen]()
+* [👁 Analyse]()
+* [📝 Ontwerpen]()
+* [🛠 Bouwen]()
+* [📲 Integreren]()
+* [💻 Testen]()
